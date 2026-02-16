@@ -1,0 +1,8 @@
+
+body{background:#0b0f14;color:white;font-family:monospace;margin:0}
+.app{display:grid;grid-template-columns:1fr 2fr 1fr;gap:10px;padding:10px}
+.ticket,.board,.bins{border:1px solid #223045;padding:10px;border-radius:10px;background:#0f1622}
+.board{display:flex;flex-direction:column;align-items:center;justify-content:center;height:300px;background:#3a2a18}
+#stack{min-height:120px;border:1px dashed #aaa;width:80%;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.bins{display:flex;flex-wrap:wrap;gap:8px}
+.bin{padding:6px 10px;border:1px solid #2f4360;border-radius:6px;cursor:pointer}
